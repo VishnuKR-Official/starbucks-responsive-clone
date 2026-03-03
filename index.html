@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Clone</title>
+
+    <link rel="icon" type="image" href="images/starbucks-logo-png-transparent.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class=" bg-light ">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white py-3 border-bottom border-light border-shadow">
+            <div class="container-fluid">
+                <div class="brand-logo ms-4 me-2" style="height: 60px; width: 60px;">
+                    <a href="https://www.starbucks.com/"><img src="/images/logo.svg" alt="starbucks logo"
+                            class="h-100 w-100"></a>
+                </div>
+                <!-- menus -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarStarbucks">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarStarbucks">
+                    <div class="navmenus p-lg-4 me-lg-4 d-flex flex-column flex-lg-row justify-content-between w-100">
+                        <!-- nav leftmenus -->
+                        <div class="leftmenus text-dark mb-3 mb-lg-0">
+                            <a href="https://www.starbucks.com/menu"
+                                class="d-block d-lg-inline-block text-dark fw-bold text-decoration-none me-lg-4 py-2">MENU</a>
+                            <a href="https://www.starbucks.com/rewards"
+                                class="d-block d-lg-inline-block text-dark fw-bold text-decoration-none me-lg-4 py-2">REWARDS</a>
+                            <a href="https://www.starbucks.com/gift"
+                                class="d-block d-lg-inline-block text-dark fw-bold text-decoration-none py-2">GIFT
+                                CARDS</a>
+                        </div>
+                        <!-- nav rightmenus -->
+                        <div class="rightmenus">
+                            <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-geo-alt fw-bold fs-4 me-2"></i>
+                                    <a href="https://www.starbucks.com/store-locator?map=39.635307,-101.337891,5z"
+                                        class="text-dark fw-semibold text-decoration-none">Find a store</a>
+                                </div>
+                                <a
+                                    href="https://www.starbucks.com/account/signin?returnUrl=https%3A%2F%2Fwww.starbucks.com%2Fmenu"><button
+                                        class="btn border-2 rounded-pill border-dark bg-light px-4">Sign in</button></a>
+                                <a href="https://www.starbucks.com/account/create"><button
+                                        class="btn border-2 rounded-pill border-dark bg-dark text-light px-4">Join
+                                        now</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <!--head slide -->
+    <main class="container-fluid px-0 px-md-5">
+        <section class="mb-4">
+            <div class="bg-success py-4 text-white fs-6 fs-md-4 fw-semibold text-center d-flex align-items-center justify-content-center"
+                style="min-height: 130px;"> It's a great day for coffee
+                <a href="https://www.starbucks.com/menu"><button
+                        class="border border-2 border-white bg-success text-light rounded-pill px-3 py-1 ms-3">Start an
+                        order</button></a>
+            </div>
+        </section>
+
+        <!-- sub slide - row 1 -->
+        <!-- image column -->
+        <section class="row g-0 my-4 align-items-stretch">
+            <div class="col-md-6">
+                <img src="images/three-glass.webp" class="img-fluid w-100 h-100 object-fit-cover" alt="Matcha">
+            </div>
+
+            <!-- description column -->
+            <div class="col-md-6 d-flex align-items-center justify-content-center text-center p-5"
+                 style="background-color: #d1d1aa;">
+                <div>
+                    <h2 class="fw-bold mb-4">Bold new matcha menu</h2>
+                    <p class="mb-4 lead">Meet the matcha edit: delicious matcha made from shade-grown green tea
+                        leaves...</p>
+                    <a href="https://www.starbucks.com/menu/drinks/matcha"
+                        class="btn btn-dark rounded-pill px-4 py-2 fw-bold"
+                        style="background-color: #006241; border: none;">Order now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- sub slide - row 2 -->
+        <!-- description column -->
+        <section class="row g-0 my-4 align-items-stretch">
+            <div class="col-md-6 d-flex align-items-center justify-content-center text-center p-5 order-2 order-md-1"
+                 style="background-color: #f8f0e5; color: #006241;">
+                <div>
+                    <h2 class="fw-bold mb-4">Caramel protein is here</h2>
+                    <p class="mb-4 lead">Power up with the new Caramel Protein Latte and Caramel Protein Matcha...</p>
+                    <a href="https://www.starbucks.com/menu/drinks/protein-beverages"
+                        class="btn btn-outline-success rounded-pill px-4 py-2 fw-bold border-2"
+                        style="color: #006241; border-color: #006241;">Explore caramel</a>
+                </div>
+            </div>
+            <!-- image column -->
+            <div class="col-md-6 order-1 order-md-2">
+                <img src="images/capichino 3.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Caramel">
+            </div>
+        </section>
+
+        <!-- sub slide - row 3 -->
+        <!-- image column -->
+        <section class="row g-0 my-4 align-items-stretch">
+            <div class="col-md-6">
+                <img src="images/welcome drink.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Rewards">
+            </div>
+            <!-- description column -->
+            <div class="col-md-6 d-flex align-items-center justify-content-center text-center p-5"
+                style="background-color: #d1d1aa;">
+                <div>
+                    <h2 class="fw-bold mb-4">Free drink? It’s yours.</h2>
+                    <p class="mb-4 lead">When you join, enjoy a free handcrafted drink with purchase...</p>
+                    <a href="https://www.starbucks.com/account/create"
+                        class="btn btn-dark rounded-pill px-4 py-2 fw-bold"
+                        style="background-color: #006241; border: none;">Join now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- sub slide - row 4 -->
+        <!-- description column -->
+        <section class="row g-0 my-4 align-items-stretch">
+            <div class="col-md-6 d-flex align-items-center justify-content-center text-center p-5 order-2 order-md-1"
+                style="background-color: #006241; color: white;">
+                <div>
+                    <h2 class="fw-bold mb-4">A new era of bakery</h2>
+                    <p class="mb-4 lead">Six new crave-worthy treats have arrived blending global inspiration...</p>
+                    <a href="https://www.starbucks.com/menu/featured/"
+                        class="btn btn-outline-light rounded-pill px-4 py-2 fw-bold">Order now</a>
+                </div>
+            </div>
+            <!-- image column -->
+            <div class="col-md-6 order-1 order-md-2">
+                <img src="images/starters.webp" class="img-fluid w-100 h-100 object-fit-cover" alt="Bakery">
+            </div>
+        </section>
+
+        <!-- sub slide - row 5 -->
+        <!-- image column -->
+        <section class="row g-0 my-4 align-items-stretch">
+            <div class="col-md-6">
+                <img src="images/photo of three people.webp" class="img-fluid w-100 h-100 object-fit-cover"
+                    alt="Team USA">
+            </div>
+            <!-- description column -->
+            <div class="col-md-6 d-flex align-items-center justify-content-center text-center p-5"
+                style="background-color: #006241; color:white">
+                <div>
+                    <h1 class="fw-bold mb-4">Now brewing: Team USA</h1>
+                    <p class="mb-4 lead">Go behind the scenes of our Team USA partnership...</p>
+                    <a href="https://www.starbucks.com/menu/featured/"
+                        class="btn btn-light rounded-pill px-4 py-2 fw-bold" style="color: #006241;">Learn
+                        more</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Text Column  inside prefooter banner-->
+        <section class="container-fluid px-0 my-4">
+            <div class="row g-0 align-items-stretch">
+
+                <div
+                    class="col-md-6 d-flex align-items-center justify-content-center text-center p-4 special-green text-white">
+                    <div class="content-wrapper">
+                        <p class="fs-6 m-0"> <!-- m-0 ensures your CSS * rule doesn't conflict -->
+                            Starbucks is proud to support Team USA in the Olympic and Paralympic Winter <br> Games
+                            Milano
+                            Cortina 2026
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Image Column in prefooter banner-->
+                <div class="col-md-6">
+                    <img src="images/last row image.webp" class="w-100 h-100 object-fit-cover special-green"
+                        alt="Starbucks">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Two prefooter descriptions -->
+        <section class="container-fluid  shadow-bottom w-100% py-3">
+            <p class="text-center mx-auto w-75 mt-4">
+                *Valid for new Starbucks Rewards members for 7 days from sign up. Coupon will be available in the offers
+                tab of your Starbucks app following sign up and may take up to 48 hours to arrive. Good at participating
+                U.S. stores for a handcrafted menu-sized beverage ($8 max value) with qualifying purchase. Qualifying
+                purchase excludes alcohol, Starbucks Card and Starbucks Cards reloads. Limit one. Cannot be combined
+                with other offers or discounts. Excludes delivery services. Sign up by 3/31/2026.
+            </p>
+
+            <p class="text-center mx-auto w-75 mt-4">
+                **Free refills of hot and iced brewed coffee and tea during same store visit. Excludes Cold Brew, Nitro
+                Cold Brew, Iced Tea Lemonade, flavored Iced Tea and Starbucks Refreshers® base. At participating
+                stores.​
+            </p>
+        </section>
+
+        <footer class="border-bottom m-5">
+            <div class="container py-4">
+
+                <!-- DESKTOP VIEW  Common footer style links arrangement-->
+                <div class="row d-none d-md-flex">
+
+                    <!-- About Us -->
+                    <div class="col">
+                        <h6 class="fw-bold">About Us</h6>
+                        <ul class="list-unstyled">
+                            <li class="my-2"><a href="https://www.starbucks.com/about-us/"
+                                    class="text-dark text-decoration-none">Our Company</a></li>
+                            <li class="my-2"><a
+                                    href="https://about.starbucks.com/stories/category/coffee-products/coffee/"
+                                    class="text-dark text-decoration-none">Our Coffee</a></li>
+                            <li class="my-2"><a href="https://about.starbucks.com/history/"
+                                    class="text-dark text-decoration-none">Our Coffee</a></li>
+                            <li class="my-2"><a href="https://about.starbucks.com/history/"
+                                    class="text-dark text-decoration-none">Starbucks Archive</a></li>
+                            <li class="my-2"><a href="https://investor.starbucks.com/"
+                                    class="text-dark text-decoration-none">Investor Relations</a></li>
+                            <li class="my-2"><a href="https://customerservice.starbucks.com/sbux"
+                                    class="text-dark text-decoration-none">Customer Service</a></li>
+                            <li class="my-2"><a href="https://www.starbucks.com/contact/"
+                                    class="text-dark text-decoration-none">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Careers -->
+                    <div class="col">
+                        <h6 class="fw-bold">Careers</h6>
+                        <ul class="list-unstyled">
+                            <li class="my-2"><a href="https://careers.starbucks.com/culture/"
+                                    class="text-dark text-decoration-none">Culture & Values</a></li>
+                            <li class="my-2"><a
+                                    href="https://about.starbucks.com/stories/category/belonging-at-starbucks/"
+                                    class="text-dark text-decoration-none">Belonging at Starbucks</a></li>
+                            <li class="my-2"><a href="https://careers.starbucks.com/benefits/education/"
+                                    class="text-dark text-decoration-none">College Achievement Plan</a></li>
+                            <li class="my-2"><a href="https://alumni.starbucks.com/login/"
+                                    class="text-dark text-decoration-none">Alumni Community</a></li>
+                            <li class="my-2"><a href="https://careers.starbucks.com/"
+                                    class="text-dark text-decoration-none">U.S. Careers</a></li>
+                            <li class="my-2"><a
+                                    href="https://careers.starbucks.com/discover-opportunities/international-careers/"
+                                    class="text-dark text-decoration-none">International Careers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Social Impact -->
+                    <div class="col">
+                        <h6 class="fw-bold">Social Impact</h6>
+                        <ul class="list-unstyled">
+                            <li class="my-2"><a
+                                    href="https://about.starbucks.com/stories/category/people-impact/communities/"
+                                    class="text-dark text-decoration-none">Communities</a></li>
+                            <li class="my-2"><a href="https://about.starbucks.com/the-starbucks-foundation/"
+                                    class="text-dark text-decoration-none">Starbucks Foundation</a></li>
+                            <li class="my-2"><a
+                                    href="https://about.starbucks.com/stories/category/people-impact/sustainability/"
+                                    class="text-dark text-decoration-none">Sustainability</a></li>
+                            <li class="my-2"><a href="https://about.starbucks.com/annual-impact-report/"
+                                    class="text-dark text-decoration-none">Impact Reporting</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Business Partners -->
+                    <div class="col">
+                        <h6 class="fw-bold">For Business Partners</h6>
+                        <ul class="list-unstyled">
+                            <li class="my-2"><a href="https://www.starbucks.com/business/landlord-faq/"
+                                    class="text-dark text-decoration-none">Landlord Support Center</a></li>
+                            <li class="my-2"><a href="https://www.starbucks.com/business/suppliers/"
+                                    class="text-dark text-decoration-none">Suppliers</a></li>
+                            <li class="my-2"><a href="https://www.starbuckscardb2b.com/s/"
+                                    class="text-dark text-decoration-none">Corporate Gift Card Sales</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Order & Pick Up -->
+                    <div class="col">
+                        <h6 class="fw-bold">Order & Pick Up</h6>
+                        <ul class="list-unstyled">
+                            <li class="my-2"><a href="https://www.starbucks.com/rewards/mobile-apps/"
+                                    class="text-dark text-decoration-none">Order on App</a></li>
+                            <li class="my-2"><a href="https://www.starbucks.com/menu"
+                                    class="text-dark text-decoration-none">Order on Web</a></li>
+                            <li class="my-2"><a href="https://www.starbucks.com/stores-and-ordering/delivery/"
+                                    class="text-dark text-decoration-none">Delivery</a></li>
+                            <li class="my-2"><a href="https://athome.starbucks.com/"
+                                    class="text-dark text-decoration-none">Coffee for Home</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!--in MOBILE VIEW the footer heads and links go to dropdown mode -->
+                <div class="d-md-none">
+                    <div class="mb-3">
+                        <button class="form-select" data-bs-toggle="collapse" data-bs-target="#aboutMobile">
+                            About Us
+                        </button>
+                        <div id="aboutMobile" class="collapse border rounded-bottom p-2">
+                            <a href="https://www.starbucks.com/about-us/"
+                                class="d-block py-1 text-dark text-decoration-none">Our Company</a>
+                            <a href="https://about.starbucks.com/history/"
+                                class="d-block py-1 text-dark text-decoration-none">Our Coffee</a>
+                            <a href="https://about.starbucks.com/history/"
+                                class="d-block py-1 text-dark text-decoration-none">Starbucks Archive</a>
+                            <a href="https://investor.starbucks.com/"
+                                class="d-block py-1 text-dark text-decoration-none">Investor Relations</a>
+                            <a href="https://about.starbucks.com/history/"
+                                class="d-block py-1 text-dark text-decoration-none">Customer Service</a>
+                            <a href="https://investor.starbucks.com/"
+                                class="d-block py-1 text-dark text-decoration-none">Investor Relations</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="d-md-none">
+                    <div class="mb-3">
+                        <button class="form-select" data-bs-toggle="collapse" data-bs-target="#aboutMobile">
+                            Careers
+                        </button>
+                        <div id="aboutMobile" class="collapse border rounded-bottom p-2">
+                            <a href="https://careers.starbucks.com/culture/"
+                                class="d-block py-1 text-dark text-decoration-none">Culture & Values</a>
+                            <a href="https://about.starbucks.com/stories/category/belonging-at-starbucks/"
+                                class="d-block py-1 text-dark text-decoration-none">Belonging at Starbucks</a>
+                            <a href="https://careers.starbucks.com/benefits/education/"
+                                class="d-block py-1 text-dark text-decoration-none">College Achievement Plan</a>
+                            <a href="https://alumni.starbucks.com/login/"
+                                class="d-block py-1 text-dark text-decoration-none">Alumni Community</a>
+                            <a href="https://careers.starbucks.com/"
+                                class="d-block py-1 text-dark text-decoration-none">U.S. Careers/a>
+                                <a href="https://careers.starbucks.com/discover-opportunities/international-careers/"
+                                    class="d-block py-1 text-dark text-decoration-none">International Careers</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="d-md-none mb-3">
+                    <button class="form-select" data-bs-toggle="collapse" data-bs-target="#socialImpactMobile">
+                        Social Impact
+                    </button>
+                    <div id="socialImpactMobile" class="collapse border rounded-bottom p-2">
+                        <a href="https://about.starbucks.com/stories/category/people-impact/communities/"
+                            class="d-block py-1 text-dark text-decoration-none">Communities</a>
+                        <a href="https://about.starbucks.com/the-starbucks-foundation/"
+                            class="d-block py-1 text-dark text-decoration-none">Starbucks Foundation</a>
+                        <a href="https://about.starbucks.com/stories/category/people-impact/sustainability/"
+                            class="d-block py-1 text-dark text-decoration-none">Sustainability</a>
+                        <a href="https://about.starbucks.com/annual-impact-report/"
+                            class="d-block py-1 text-dark text-decoration-none">Environmental & Social Impact Report</a>
+                    </div>
+                </div>
+
+
+                <div class="d-md-none mb-3">
+                    <button class="form-select" data-bs-toggle="collapse" data-bs-target="#businessPartnersMobile">
+                        For Business Partners
+                    </button>
+                    <div id="businessPartnersMobile" class="collapse border rounded-bottom p-2">
+                        <a href="https://www.starbucks.com/business/landlord-faq/"
+                            class="d-block py-1 text-dark text-decoration-none">Landlord Support Center</a>
+                        <a href="https://www.starbucks.com/business/suppliers/"
+                            class="d-block py-1 text-dark text-decoration-none">Suppliers</a>
+                        <a href="https://www.starbuckscardb2b.com/s/"
+                            class="d-block py-1 text-dark text-decoration-none">Corporate Gift Card Sales</a>
+                        <a href="https://www.nestlecoffeepartnerssl.com/our-brands/we-proudly-serve-starbucks"
+                            class="d-block py-1 text-dark text-decoration-none">We Proudly Serve Starbucks</a>
+                    </div>
+                </div>
+
+
+                <div class="d-md-none mb-3">
+                    <button class="form-select" data-bs-toggle="collapse" data-bs-target="#orderPickupMobile">
+                        Order & Pick Up
+                    </button>
+                    <div id="orderPickupMobile" class="collapse border rounded-bottom p-2">
+                        <a href="https://www.starbucks.com/rewards/mobile-apps/"
+                            class="d-block py-1 text-dark text-decoration-none">Order on the App</a>
+                        <a href="https://www.starbucks.com/menu"
+                            class="d-block py-1 text-dark text-decoration-none">Order on the Web</a>
+                        <a href="https://www.starbucks.com/stores-and-ordering/delivery/"
+                            class="d-block py-1 text-dark text-decoration-none">Delivery</a>
+                        <a href="https://athome.starbucks.com/" class="d-block py-1 text-dark text-decoration-none">Find
+                            Coffee for Home</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Social Icons -->
+            <div class="d-flex gap-3 mb-4">
+                <a href="https://open.spotify.com/user/starbucks" class="social-icon"><i class="bi bi-spotify"></i></a>
+                <a href="https://www.facebook.com/Starbucks/" class="social-icon"><i class="bi bi-facebook"></i></a>
+                <a href="https://in.pinterest.com/starbucks/" class="social-icon"><i class="bi bi-pinterest"></i></a>
+                <a href="https://www.instagram.com/starbucks" class="social-icon"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.youtube.com/starbucks" class="social-icon"><i class="bi bi-youtube"></i></a>
+                <a href="https://x.com/starbucks/" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+            </div>
+
+            <!-- Legal Links -->
+            <ul class="list-unstyled small">
+                <li class="mb-2"><a href="https://www.starbucks.com/terms/privacy-notice/" class="footer-link">Privacy Notice</a></li>
+                <li class="mb-2"><a href="https://www.starbucks.com/consumer-health-data-privacy-notice/" class="footer-link">Consumer Health Privacy Notice</a></li>
+                <li class="mb-2"><a href="https://www.starbucks.com/terms/starbucks-terms-of-use/" class="footer-link">Terms of Use</a></li>
+                <li class="mb-2"><a href="https://www.starbucks.com/personal-information" class="footer-link">Do Not Sell or Share My Personal Information</a></li>
+                <li class="mb-2"><a href="https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-70076.pdf" class="footer-link">CA Supply Chain Act</a></li>
+                <li class="mb-2"><a href="https://www.starbucks.com/about-us/accessibility/" class="footer-link">Accessibility</a></li>
+                <li class="mb-2"><a href="https://www.starbucks.com/" class="footer-link">Cookie Preferences</a></li>
+            </ul>
+
+            <!-- Copyright -->
+            <p class="text-muted small mt-4">
+                © 2026 Starbucks Coffee Company. All rights reserved.
+            </p>
+
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="sample.js"></script>
+</body>
+
+</html>
